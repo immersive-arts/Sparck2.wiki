@@ -6,10 +6,9 @@
 * [[reference|QS1-Reference]]  
   * {[[Expressions|QS1-Expressions]]}  
     * {[[Expressions-Usage|QS1-Expr-Usage]]}  
-    * {[[Expressions-Variables|QS1-Expr-Variables]]}
-
+    * {[[Expressions-Variables|QS1-Expr-Variables]]}   
+* [[Using VSCode | QS1_VisualStudioCode]]
 
 # [[QueScript v0.x|QS0-Introduction]]  
   * [[reference|QS0-Reference]]  
 
-# [[Using VSCode | QS1_VisualStudioCode]]
