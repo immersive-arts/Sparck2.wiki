@@ -6,3 +6,4 @@
 
  * [[reference for v0.x|QS0-Reference]]
 
+## [[Setup|QS1-VisualStudioCode]] Visual Studio Code
