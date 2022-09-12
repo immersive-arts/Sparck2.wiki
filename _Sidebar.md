@@ -11,3 +11,5 @@
 
 # [[QueScript v0.x|QS0-Introduction]]  
   * [[reference|QS0-Reference]]  
+
+# [[Using VSCode | QS1_VisualStudioCode]]
