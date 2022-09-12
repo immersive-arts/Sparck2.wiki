@@ -1,1 +1,8 @@
-Welcome to the Sparck2 wiki!
+Welcome to SPARCK Wiki. In this wiki you will find all relevant information to get you started with
+
+[[Installation|Installation]]
+
+[[Building|Building]]
+
+[[QueScript|QueScript]]
+
