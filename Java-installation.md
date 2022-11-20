@@ -54,11 +54,11 @@ Windows Registry Editor Version 5.00
 
 4. adjust all the paths and versions according to the downloaded JDK in the previous step:
 
-   if you have JDK 19 installed and your path looks like this:
+   For example, if you have JDK 19 installed and your path looks like this:
 
    `C:\Program Files\Java\jdk-19.0.2`
 
-   replace all occurences of `jdk-19.0.2` with `jdk-19.0.1`
+   replace all occurrences of `jdk-19.0.1` with `jdk-19.0.2`
 
 5. save the file with a .reg extension and execute it with admin rights. 
 
