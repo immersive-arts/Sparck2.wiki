@@ -52,9 +52,9 @@ Windows Registry Editor Version 5.00
 "JavaHome"="C:\\Program Files\\Java\\jdk-19.0.1"
 ```
 
-4. adjust all the paths and versions according to the downloaded JDK in the previous step:
+4. adjust all the paths and versions according to the already installed or downloaded JDK in the previous step:
 
-   For example, if you have JDK 19 installed and your path looks like this:
+   For example, if you have a newer JDK 19 installed and your path looks like this:
 
    `C:\Program Files\Java\jdk-19.0.2`
 
