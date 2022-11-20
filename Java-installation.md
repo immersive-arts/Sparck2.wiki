@@ -1,5 +1,9 @@
 These instructions should help Max-MSP to find the installed JDK:
 
+## OSX
+
+Install the official [JRE 8](https://www.java.com/en/download/apple.jsp) or any Java version above 1.8 and you should be fine.
+
 ## Windows
 
 If you installed the official JDK or [openJDK](https://jdk.java.net/19/) and stored the extracted folder under
