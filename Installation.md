@@ -11,23 +11,15 @@ There are three flavors of SPARCK:
 
 ## Instructions for flavor 2. and 3.
 
-1. Download and install [[Max 8.2|https://cycling74.com/downloads/]]
+1. Download and install [[Max 8.2|https://cycling74.com/downloads/]]. Start it for the first time. This creates the required file structures.
 
 2. Download and install [Java 8](https://www.java.com/en/download/manual.jsp) JRE or higher. 
    * On Windows this might require additionaly to follow these [[Java installation instructions|Java-installation]].
 
-3. Pull [SPARCK](https://github.com/tecartlab/SPARCK) to a suitable folder on your system and symlink it to the Max8 package folder. This way you can stay up to date with the development (which is happening on the development branch).
-
-   * For OSX this is simple, just create an alias of the 'sparck' folder inside your git SPARCK repo and drop it in  your ~/Documents/Max 8/Packages folder.
-
-   * For Windows you need open a 'cmd' window and enter
-
-   ```
-   mklink /J "C:\Users\<your username>\Documents\Max 8\Packages\sparck" "C:\<your path to this repository>\sparck"
-   ```
+3. Pull this git repo [SPARCK](https://github.com/immersive-arts/Sparck2) into the Max8 package folder (~Documents/Max 8/Packages). 
 
 4. Restart Max and then go to Menu > File > Show Package Manger and search for the SPARCK package and launch it.
 
 5. Upon starting SPARCK for the first time, it will check if all the required packages are installed. If not, a popup windows appears and you need to install the packages via package manager.
 
-   1. The only exception is the [ossia package](https://github.com/ossia/libossia/releases/tag/v1.2.4), which you need to download and install manually inside the Packages folder.
+   1. The only exception is the [ossia package](https://github.com/ossia/libossia/releases), which you need to download and install manually into the packages folder.
