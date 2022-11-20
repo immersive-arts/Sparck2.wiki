@@ -14,7 +14,7 @@ There are three flavors of SPARCK:
 1. Download and install [[Max 8.2|https://cycling74.com/downloads/]]
 
 2. Download and install [Java 8](https://www.java.com/en/download/manual.jsp) JRE or higher. 
-   * On Windows this might require additionaly to follow these [Java installation insructions].
+   * On Windows this might require additionaly to follow these [[Java installation instructions|Java-installation]].
 
 3. Pull [SPARCK](https://github.com/tecartlab/SPARCK) to a suitable folder on your system and symlink it to the Max8 package folder. This way you can stay up to date with the development (which is happening on the development branch).
 
