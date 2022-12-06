@@ -14,6 +14,7 @@ There are three flavors of SPARCK:
 1. Download and install [[Max 8.2|https://cycling74.com/downloads/]]. Start it for the first time. This creates the required file structures.
 
 2. Download and install [Java 8](https://www.java.com/en/download/manual.jsp) JRE or higher. 
+   * On OSX the AZUL intallers are recommended: [latest JDK](https://www.azul.com/downloads/?version=java-19-sts&os=macos&package=jdk)
    * On Windows this might require additionaly to follow these [[Java installation instructions|Java-installation]].
 
 3. Pull this git repo [SPARCK](https://github.com/immersive-arts/Sparck2) into the Max8 package folder (~Documents/Max 8/Packages). 
